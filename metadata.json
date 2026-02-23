@@ -1,0 +1,5 @@
+{
+  "name": "Faso Coder - Plateforme des Clubs Universitaires",
+  "description": "Plateforme SaaS multi-tenant pour la gestion des clubs universitaires au Burkina Faso. Gestion des membres, hackathons, cartes de membre avec QR Code et intégration Mobile Money.",
+  "requestFramePermissions": []
+}
